@@ -1,0 +1,22 @@
+# Complete Raspberry Pi Remote Control Dependencies
+# Install with: pip install -r requirements_complete.txt
+
+# Core Dependencies (Required)
+Flask==2.3.3
+opencv-python==4.8.1.78
+pyautogui==0.9.54
+numpy==1.24.3
+Pillow==10.0.1
+
+# USB Control Dependencies (Optional - for USB gadget mode)
+pyusb==1.2.1
+hidapi==0.14.0
+
+# Keyboard Monitoring Dependencies (Optional - for keyboard unlock)
+pynput==1.7.6
+
+# Serial Communication Dependencies (Optional - for serial mode)
+pyserial==3.5
+
+# HTTP Requests Dependencies (Optional - for keyboard monitor)
+requests==2.31.0
